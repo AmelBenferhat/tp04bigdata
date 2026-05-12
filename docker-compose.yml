@@ -1,0 +1,12 @@
+version: '3'
+
+services:
+  sensor:
+    build: ./sensor
+    container_name: sensor_container
+
+  server:
+    build: ./server
+    container_name: server_container
+    ports:
+      - "5000:5000"
